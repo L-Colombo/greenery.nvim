@@ -230,6 +230,10 @@ greenery.color_groups = function(p)
         ["@lsp.type.enum.rust"]               = { fg = p.neon },
         ["@lsp.type.struct.rust"]             = { fg = p.neon },
 
+        -- Typescripts
+        ["@tag.attribute.tsx"]                = { fg = p.forest },
+        ["@tag.builtin.tsx"]                  = { fg = p.leaf },
+
         -- TODO comments
         -- TODO: complete the TODO comments
         TodoBgTODO                            = { bg = p.neon, fg = p.black },
